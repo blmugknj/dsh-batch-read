@@ -1,5 +1,5 @@
 {
-  "name": "dsh-batch-read",
+  "name": "@bmgn/dsh-batch-read",
   "version": "0.2.3",
   "description": "Read multiple files or line ranges in one tool call, with a total character budget and numbered excerpts.",
   "license": "MIT",
