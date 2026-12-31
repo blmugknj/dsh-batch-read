@@ -1,0 +1,39 @@
+{
+  "name": "dsh-batch-read",
+  "version": "0.2.3",
+  "description": "Read multiple files or line ranges in one tool call, with a total character budget and numbered excerpts.",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.2 <0.5.0-0"
+  },
+  "scripts": {
+    "test": "node test/unit.test.mjs",
+    "check": "node --check index.js"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "test/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blmugknj/dsh-batch-read.git"
+  },
+  "homepage": "https://github.com/blmugknj/dsh-batch-read#readme",
+  "bugs": {
+    "url": "https://github.com/blmugknj/dsh-batch-read/issues"
+  }
+}
