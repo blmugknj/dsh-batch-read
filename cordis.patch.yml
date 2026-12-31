@@ -1,4 +1,4 @@
 # Inserts the dsh-batch-read plugin row.
 - insert:
     - id: batch-read
-      name: dsh-batch-read
+      name: @bmgn/dsh-batch-read
