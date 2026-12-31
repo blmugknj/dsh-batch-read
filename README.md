@@ -1,4 +1,4 @@
-# dsh-batch-read
+# @bmgn/dsh-batch-read
 
 零依赖 DSH 插件：一次工具调用批量读取多个文件或行范围，带行号、总字符预算与截断提示，替代多次单文件 read 调用。
 
@@ -26,7 +26,7 @@
 ## 文件
 
 - `index.js` — 插件入口：导出 `name`/`inject`/`apply`；用 `ctx.tools.register({ name:'read_files', ... })`（与社区插件 dsh-read-url 相同模式，不需要 import 宿主包）。
-- `cordis.patch.yml` — 插入插件行（id `batch-read`，name `dsh-batch-read`）。
+- `cordis.patch.yml` — 插入插件行（id `batch-read`，name `@bmgn/dsh-batch-read`）。
 - `test/unit.test.mjs` — 14 个用例（验证/多文件行范围/边界/预算/注册/schema 子集）。
 - `package.json` — 0 运行时依赖，version 0.2.3，engines.dsh `>=0.3.0-rc.2 <0.5.0-0`。
 
@@ -44,4 +44,4 @@ node test/unit.test.mjs
 
 ## 安装
 
-将本目录作为 DSH desktop profile 的本地依赖（`link:` 或 `file:`），并把 `dsh-batch-read` 加入 `dsh.profile.bundles`。重新安装 profile 依赖并重启 DSH；修改依赖前先备份 profile 配置。
+将本目录作为 DSH desktop profile 的本地依赖（`link:` 或 `file:`），并把 `@bmgn/dsh-batch-read` 加入 `dsh.profile.bundles`。重新安装 profile 依赖并重启 DSH；修改依赖前先备份 profile 配置。
